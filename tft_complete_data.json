@@ -1,0 +1,155 @@
+{
+  "version": "S16",
+  "source": "完整数据集",
+  "traits": [
+    {
+      "name": "皮尔特沃夫",
+      "id": "piltover",
+      "description": "皮尔特沃夫单位会生成进度条，满时提供强化",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "生成1次进度"},
+        {"level": 2, "units": 4, "effect": "生成2次进度"},
+        {"level": 3, "units": 6, "effect": "生成3次进度"},
+        {"level": 4, "units": 8, "effect": "生成4次进度"}
+      ]
+    },
+    {
+      "name": "祖安",
+      "id": "zaun",
+      "description": "祖安单位会在战斗中改造装备",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "改造1件装备"},
+        {"level": 2, "units": 4, "effect": "改造2件装备"},
+        {"level": 3, "units": 6, "effect": "改造3件装备"}
+      ]
+    },
+    {
+      "name": "艾欧尼亚",
+      "id": "ionia",
+      "description": "艾欧尼亚单位会闪避攻击并反击",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "15%闪避"},
+        {"level": 2, "units": 3, "effect": "25%闪避"},
+        {"level": 3, "units": 4, "effect": "40%闪避"},
+        {"level": 4, "units": 5, "effect": "50%闪避"}
+      ]
+    },
+    {
+      "name": "德玛西亚",
+      "id": "demacia",
+      "description": "德玛西亚单位获得护甲和魔抗",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "30护甲/魔抗"},
+        {"level": 2, "units": 4, "effect": "50护甲/魔抗"},
+        {"level": 3, "units": 6, "effect": "80护甲/魔抗"},
+        {"level": 4, "units": 8, "effect": "120护甲/魔抗"}
+      ]
+    },
+    {
+      "name": "诺克萨斯",
+      "id": "noxus",
+      "description": "诺克萨斯单位获得生命值和攻击力",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "250生命值"},
+        {"level": 2, "units": 4, "effect": "450生命值"},
+        {"level": 3, "units": 6, "effect": "700生命值"}
+      ]
+    },
+    {
+      "name": "比尔吉沃特",
+      "id": "bilgewater",
+      "description": "比尔吉沃特单位获得额外金币",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "每秒1金币"},
+        {"level": 2, "units": 3, "effect": "每秒2金币"},
+        {"level": 3, "units": 4, "effect": "每秒3金币"}
+      ]
+    },
+    {
+      "name": "弗雷尔卓德",
+      "id": "freljord",
+      "description": "弗雷尔卓德单位获得护盾",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "150护盾"},
+        {"level": 2, "units": 4, "effect": "300护盾"},
+        {"level": 3, "units": 6, "effect": "500护盾"}
+      ]
+    },
+    {
+      "name": "皮城学院",
+      "id": "academy",
+      "description": "学院单位获得法术强度和移动速度",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "10法强"},
+        {"level": 2, "units": 3, "effect": "20法强"},
+        {"level": 3, "units": 4, "effect": "35法强"}
+      ]
+    },
+    {
+      "name": "挑战者",
+      "id": "challenger",
+      "description": "挑战者会冲向敌人并攻击",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "冲刺"},
+        {"level": 2, "units": 4, "effect": "冲刺+攻速"},
+        {"level": 3, "units": 6, "effect": "冲刺+更多攻速"}
+      ]
+    },
+    {
+      "name": "护卫",
+      "id": "protector",
+      "description": "护卫为相邻友军提供护盾",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "150护盾"},
+        {"level": 2, "units": 3, "effect": "250护盾"},
+        {"level": 3, "units": 4, "effect": "400护盾"}
+      ]
+    },
+    {
+      "name": "神射手",
+      "id": "sniper",
+      "description": "神射手攻击距离增加",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "增加射程"},
+        {"level": 2, "units": 4, "effect": "大幅增加射程"}
+      ]
+    },
+    {
+      "name": "刺客",
+      "id": "assassin",
+      "description": "刺客会跳到后排并获得暴击几率",
+      "tiers": [
+        {"level": 1, "units": 2, "effect": "跳后排+10%暴击"},
+        {"level": 2, "units": 4, "effect": "跳后排+25%暴击"}
+      ]
+    }
+  ],
+  "champions": [
+    {"name": "凯特琳", "id": "caitlyn", "cost": 1, "traits": ["piltover", "sniper"]},
+    {"name": "蔚", "id": "vi", "cost": 1, "traits": ["zaun", "brawler"]},
+    {"name": "艾瑞莉娅", "id": "irelia", "cost": 2, "traits": ["ionia", "blademaster"]},
+    {"name": "盖伦", "id": "garen", "cost": 2, "traits": ["demacia", "protector"]},
+    {"name": "崔丝塔娜", "id": "tristana", "cost": 2, "traits": ["piltover", "challenger"]},
+    {"name": "德莱厄斯", "id": "darius", "cost": 3, "traits": ["noxus", "warrior"]},
+    {"name": "菲奥娜", "id": "fiora", "cost": 3, "traits": ["demacia", "blademaster"]},
+    {"name": "金克丝", "id": "jinx", "cost": 4, "traits": ["zaun", "challenger"]},
+    {"name": "艾克", "id": "ekko", "cost": 4, "traits": ["zaun", "academy"]},
+    {"name": "卡特琳娜", "id": "katarina", "cost": 4, "traits": ["noxus", "assassin"]},
+    {"name": "烬", "id": "jhin", "cost": 4, "traits": ["ionia", "sniper"]},
+    {"name": "杰斯", "id": "jayce", "cost": 5, "traits": ["piltover", "academy"]},
+    {"name": "厄运小姐", "id": "missfortune", "cost": 5, "traits": ["bilgewater", "sniper"]},
+    {"name": "奥莉安娜", "id": "orianna", "cost": 5, "traits": ["piltover", "protector"]},
+    {"name": "沃里克", "id": "warwick", "cost": 1, "traits": ["zaun", "brawler"]},
+    {"name": "拉克丝", "id": "lux", "cost": 3, "traits": ["demacia", "academy"]},
+    {"name": "乐芙兰", "id": "leblanc", "cost": 3, "traits": ["ionia", "assassin"]},
+    {"name": "赵信", "id": "xinzhao", "cost": 2, "traits": ["ionia", "challenger"]},
+    {"name": "丽桑卓", "id": "lissandra", "cost": 2, "traits": ["freljord", "sorcerer"]},
+    {"name": "布隆", "id": "braum", "cost": 2, "traits": ["freljord", "protector"]},
+    {"name": "俄洛伊", "id": "illaoi", "cost": 3, "traits": ["bilgewater", "brawler"]},
+    {"name": "纳尔", "id": "gnar", "cost": 3, "traits": ["freljord", "brawler"]},
+    {"name": "烬罗", "id": "camille", "cost": 4, "traits": ["piltover", "blademaster"]},
+    {"name": "维克托", "id": "viktor", "cost": 4, "traits": ["zaun", "sorcerer"]},
+    {"name": "黑默丁格", "id": "heimerdinger", "cost": 5, "traits": ["piltover", "academy"]},
+    {"name": "艾尼维亚", "id": "anivia", "cost": 5, "traits": ["freljord", "sorcerer"]}
+  ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分析结果 - TFT 羁绊分析工具</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- 标题区域 -->
+        <header>
+            <h1>📊 分析结果</h1>
+            <p class="subtitle">
+                {{ population }}人口 / {{ num_traits }}羁绊
+                <span class="highlight">共 {{ total }} 种组合</span>
+            </p>
+        </header>
+
+        <!-- 返回按钮 -->
+        <div class="back-section">
+            <a href="/" class="btn-secondary">← 返回首页</a>
+        </div>
+
+        <!-- 结果统计 -->
+        <div class="stats-section">
+            <div class="stat-card">
+                <h3>📈 总组合数</h3>
+                <p class="stat-number">{{ total }}</p>
+            </div>
+            <div class="stat-card">
+                <h3>👥 人口限制</h3>
+                <p class="stat-number">{{ population }}</p>
+            </div>
+            <div class="stat-card">
+                <h3>🎯 羁绊数量</h3>
+                <p class="stat-number">{{ num_traits }}</p>
+            </div>
+        </div>
+
+        <!-- 组合列表 -->
+        <div class="combinations-section">
+            <h2>🎋 所有组合</h2>
+
+            {% if combinations %}
+            <div class="combinations-grid">
+                {% for combo in combinations %}
+                <div class="combo-card">
+                    <h3>组合 {{ loop.index }}</h3>
+
+                    <ul class="trait-list">
+                        {% set total_pop = 0 %}
+                        {% for trait in combo %}
+                            {% set min_units = trait.tiers[0].units %}
+                            {% set total_pop = total_pop + min_units %}
+
+                            <li>
+                                <span class="trait-name">{{ trait.name }}</span>
+                                <span class="trait-units">{{ min_units }}人</span>
+                            </li>
+                        {% endfor %}
+                    </ul>
+
+                    <div class="combo-summary">
+                        总计: {{ total_pop }} 人口
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="no-results">
+                <p>😕 没有找到符合条件的组合</p>
+                <p>请尝试调整人口数量或羁绊数量</p>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- 页脚 -->
+        <footer>
+            <p>基于 Flask + Python 构建 | 学习模式教学项目</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFT 羁绊分析工具</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- 标题区域 -->
+        <header>
+            <h1>🎮 TFT 羁绊组合分析工具</h1>
+            <p class="subtitle">找出所有可能的羁绊组合</p>
+        </header>
+
+        <!-- 错误提示 -->
+        {% if error %}
+        <div class="error-box">
+            <p>⚠️ {{ error }}</p>
+        </div>
+        {% endif %}
+
+        <!-- 表单区域 -->
+        <div class="form-section">
+            <h2>📊 分析设置</h2>
+
+            <form action="/analyze" method="POST">
+                <!-- 人口设置 -->
+                <div class="form-group">
+                    <label for="population">
+                        👥 人口数量:
+                    </label>
+                    <select name="population" id="population">
+                        <option value="7">7 人口</option>
+                        <option value="8">8 人口</option>
+                        <option value="9" selected>9 人口</option>
+                        <option value="10">10 人口</option>
+                    </select>
+                </div>
+
+                <!-- 羁绊数量 -->
+                <div class="form-group">
+                    <label for="num_traits">
+                        🎯 羁绊数量:
+                    </label>
+                    <select name="num_traits" id="num_traits">
+                        <option value="3">3 羁绊</option>
+                        <option value="4" selected>4 羁绊</option>
+                        <option value="5">5 羁绊</option>
+                    </select>
+                </div>
+
+                <!-- 提交按钮 -->
+                <button type="submit" class="btn-primary">
+                    🔍 开始分析
+                </button>
+            </form>
+        </div>
+
+        <!-- 说明区域 -->
+        <div class="info-section">
+            <h3>💡 使用说明</h3>
+            <ul>
+                <li>选择你的人口上限（例如：9人口）</li>
+                <li>选择你想激活的羁绊数量（例如：4羁绊）</li>
+                <li>点击"开始分析"查看所有可能组合</li>
+            </ul>
+        </div>
+
+        <!-- 页脚 -->
+        <footer>
+            <p>基于 Flask + Python 构建 | 学习模式教学项目</p>
+        </footer>
+    </div>
+</body>
+</html>

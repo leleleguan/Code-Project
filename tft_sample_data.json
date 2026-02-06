@@ -1,0 +1,121 @@
+{
+  "version": "15.24.1",
+  "set": "set12",
+  "traits": [
+    {
+      "name": "皮尔特沃夫",
+      "id": "piltover",
+      "description": "皮尔特沃夫单位会生成进度条，满时提供强化",
+      "tiers": [
+        {"units": 2, "effect": "生成1次进度"},
+        {"units": 4, "effect": "生成2次进度"},
+        {"units": 6, "effect": "生成3次进度"}
+      ]
+    },
+    {
+      "name": "祖安",
+      "id": "zaun",
+      "description": "祖安单位会在战斗中改造装备",
+      "tiers": [
+        {"units": 2, "effect": "改造1件装备"},
+        {"units": 4, "effect": "改造2件装备"},
+        {"units": 6, "effect": "改造3件装备"}
+      ]
+    },
+    {
+      "name": "艾欧尼亚",
+      "id": "ionia",
+      "description": "艾欧尼亚单位会闪避攻击",
+      "tiers": [
+        {"units": 2, "effect": "15%闪避"},
+        {"units": 3, "effect": "25%闪避"},
+        {"units": 4, "effect": "40%闪避"}
+      ]
+    },
+    {
+      "name": "德玛西亚",
+      "id": "demacia",
+      "description": "德玛西亚单位获得护甲和魔抗",
+      "tiers": [
+        {"units": 2, "effect": "30护甲/魔抗"},
+        {"units": 4, "effect": "50护甲/魔抗"},
+        {"units": 6, "effect": "80护甲/魔抗"}
+      ]
+    },
+    {
+      "name": "诺克萨斯",
+      "id": "noxus",
+      "description": "诺克萨斯单位获得生命值",
+      "tiers": [
+        {"units": 2, "effect": "250生命值"},
+        {"units": 4, "effect": "450生命值"},
+        {"units": 6, "effect": "700生命值"}
+      ]
+    },
+    {
+      "name": "比尔吉沃特",
+      "id": "bilgewater",
+      "description": "比尔吉沃特单位获得额外金币",
+      "tiers": [
+        {"units": 2, "effect": "每秒1金币"},
+        {"units": 3, "effect": "每秒2金币"}
+      ]
+    },
+    {
+      "name": "弗雷尔卓德",
+      "id": "freljord",
+      "description": "弗雷尔卓德单位获得护盾",
+      "tiers": [
+        {"units": 2, "effect": "150护盾"},
+        {"units": 4, "effect": "300护盾"}
+      ]
+    }
+  ],
+  "champions": [
+    {
+      "name": "凯特琳",
+      "cost": 1,
+      "traits": ["piltover", "sniper"]
+    },
+    {
+      "name": "蔚",
+      "cost": 1,
+      "traits": ["zaun", "brawler"]
+    },
+    {
+      "name": "艾瑞莉娅",
+      "cost": 2,
+      "traits": ["ionia", "bladeMaster"]
+    },
+    {
+      "name": "盖伦",
+      "cost": 2,
+      "traits": ["demacia", "knight"]
+    },
+    {
+      "name": "德莱厄斯",
+      "cost": 3,
+      "traits": ["noxus", "warrior"]
+    },
+    {
+      "name": "菲奥娜",
+      "cost": 3,
+      "traits": ["demacia", "bladeMaster"]
+    },
+    {
+      "name": "艾克",
+      "cost": 4,
+      "traits": ["zaun", "sorcerer"]
+    },
+    {
+      "name": "卡特琳娜",
+      "cost": 4,
+      "traits": ["noxus", "assassin"]
+    },
+    {
+      "name": "金克丝",
+      "cost": 5,
+      "traits": ["zaun", "sniper"]
+    }
+  ]
+}
